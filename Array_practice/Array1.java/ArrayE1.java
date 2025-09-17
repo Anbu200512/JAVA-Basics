@@ -1,0 +1,16 @@
+public class ArrayE1{
+    public static void main(String args[]){
+        array();
+    }
+    public static void array(){
+        int[] nums={2,7,11,15};
+        for(int i=0;i<nums.length;i++){
+            for(int j=i+1;j<nums.length;j++){
+                if(nums[i]+nums[j]==9){
+                    System.out.print(i);
+                    System.out.print(j);
+                }
+            }
+        }
+    }
+}
